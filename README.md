@@ -1,2 +1,2 @@
 # TeftisMatikWpf-Releases
-TeftisMatik Uygulama Güncellemsi İçin Kullanılır.
+TeftisMatik Uygulama Güncellemesi İçin Kullanılır.
